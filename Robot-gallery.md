@@ -1,4 +1,4 @@
-Welcome to the Robot-Gallery wiki!
+Welcome to the Robot-Gallery wiki!A robort gallery website is established by using react framework and typescript.
 
 ## [See code](https://github.com/Yuanyuan-Mei/Robot-Gallery)
 ## Introduction video
